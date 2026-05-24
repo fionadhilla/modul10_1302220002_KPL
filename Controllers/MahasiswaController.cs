@@ -1,7 +1,9 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace tpmodul10_1302220002.Controllers
 {
+    [Authorize]
     [ApiController]
     [Route("[controller]")]
     public class MahasiswaController : ControllerBase
